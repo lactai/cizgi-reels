@@ -1,0 +1,14 @@
+interface:
+  display_name: Çizgi Reels
+  short_description: Türkçe sesli, referansa bağlı 2D kıssa animasyonu
+  default_prompt: $cizgi-reels ile bu hikâyeyi seslendir ve dikey animasyon olarak
+    üret.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
